@@ -1,5 +1,3 @@
-Colour Music Sensor
-  
 Things you will need:  
 * Arduinio Nano V3 Board  
 * 8 Ohms 0.3W Speaker  
