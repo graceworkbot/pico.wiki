@@ -1,17 +1,17 @@
 Colour Music Sensor
   
-Things you will need:
--Arduinio Nano V3 Board
--8 Ohms 0.3W Speaker
--Colour Sensor TCS3200
--Superflux RGB LED
--Micro SD Card Adapter
--Micro SD Card
--Micro SD Card Reader
--NPN Transistor
--Wires 
--Soldering Iron
--Solder
+Things you will need:  
+* Arduinio Nano V3 Board  
+* 8 Ohms 0.3W Speaker  
+* Colour Sensor TCS3200  
+* Superflux RGB LED  
+* Micro SD Card Adapter  
+* Micro SD Card 
+* Micro SD Card Reader    
+* NPN Transistor  
+* Wires   
+* Soldering Iron  
+* Solder
   
 For the physical board connections, we will be following this arduino nano pinout:
 ![](http://lab.dejaworks.com/wp-content/uploads/2016/08/Arduino-Nano-Pinout-1024x724.png)  
