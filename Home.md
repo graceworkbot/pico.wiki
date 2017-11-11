@@ -41,6 +41,7 @@ Note: You have to download the TMRpcm library to get it to work. You can downloa
 
 Source Code for the color Music Sensor:
 
+```
 #include <SPI.h>
 #include <SD.h>
 #include <TMRpcm.h>
@@ -103,7 +104,6 @@ void setup() {
 
 void printDirectory(File dir, int numTabs) {
   while (true) {
-
     File entry =  dir.openNextFile();
     if (! entry) {
       // no more files
@@ -279,4 +279,4 @@ void setColor(int redValue, int greenValue, int blueValue) {
   analogWrite(greenPin, greenValue);
   analogWrite(bluePin, blueValue);
 }
-
+```
